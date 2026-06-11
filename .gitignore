@@ -1,0 +1,66 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Environment variables
+.env
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.json
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Temporary files
+*.tmp
+*.temp
+
+# MLflow
+mlruns/
+
+# DVC
+.dvc/cache/
+
+# Output files
+output.csv
+
+# Large datasets
+data/
+datasets/
